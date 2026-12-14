@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.pytest_cache/
+*.xls*
+*.csv
+*.log
+*.pem
+*.key
+*.zip
+*.bundle
+*.json
+!examples/workshop.json
+out/
+private/
+.DS_Store

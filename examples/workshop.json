@@ -1,0 +1,17 @@
+{
+  "timeUnit": "Monthly",
+  "totalPeriods": 3,
+  "projectStartDate": "2026-01-01",
+  "stages": [
+    {"stageId": "A", "stageName": "Morning", "activePeriods": {"start": 0, "end": 3}},
+    {"stageId": "B", "stageName": "Afternoon", "activePeriods": {"start": 0, "end": 3}}
+  ],
+  "cashFlowItems": [
+    {"id": "venue", "category": "Venue", "amount": 1200, "startPeriod": 0,
+     "stageAllocation": {"A": 1, "B": 1}},
+    {"id": "supplies", "category": "Materials", "amount": 300, "startPeriod": 1,
+     "duration": 2, "distribution": "even", "isGlobalCost": true},
+    {"id": "tickets", "category": "Tickets", "amount": -1800, "startPeriod": 2,
+     "duration": 2, "distribution": [1, 2], "stageAllocation": {"A": 2, "B": 1}}
+  ]
+}
